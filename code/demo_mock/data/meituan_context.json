@@ -1,0 +1,32 @@
+{
+  "name": "广州公开地点 + 高德真实导入 + 演示平衡扩充背景",
+  "as_of": "2026-05-22",
+  "scope": "核心地点、行政区和基础坐标来自仓库既有广州样本与高德公开地点导入；真实模式下不再为凑整额外补 synthetic 资源，只保留真实样本并统一重建 availability / routes / weather 等派生文件。",
+  "public_indicators": {
+    "modeled_city": "广州",
+    "districts": "天河、越秀、番禺、海珠、白云",
+    "coverage_strategy": "保留既有真实样本 + 导入高德公开 POI/餐厅种子（当前 POI 1091 / 餐厅 562）+ 在真实模式下直接输出真实可用集合，不再强制补齐到固定配额 + 统一重建 availability / routes / weather"
+  },
+  "modeled_fields": [
+    "meituan_poi_id",
+    "dianping_shop_id",
+    "business_line",
+    "category_v1/category_v2",
+    "business_area",
+    "geo.amap_location",
+    "rating_count",
+    "monthly_sales/monthly_interest",
+    "group_buy_deals/ticket_deals",
+    "delivery",
+    "merchant_metrics",
+    "review_trends",
+    "platform_badges",
+    "source",
+    "verification_status"
+  ],
+  "sources": [
+    "仓库现有广州 demo 样本",
+    "高德公开地点检索导入种子",
+    "统一脚本重建的可用性、路线与天气派生数据"
+  ]
+}

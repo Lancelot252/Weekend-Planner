@@ -1,0 +1,175 @@
+{
+  "provider": "demo_weather_v1",
+  "city": "广州",
+  "region": "guangzhou",
+  "district_profiles": [
+    {
+      "region": "guangzhou",
+      "district": "tianhe",
+      "district_name": "天河区",
+      "hourly": [
+        {
+          "time": "morning",
+          "condition": "多云",
+          "temperature_c": 27,
+          "precipitation_probability": 0.18,
+          "wind_level": 2
+        },
+        {
+          "time": "afternoon",
+          "condition": "闷热多云",
+          "temperature_c": 31,
+          "precipitation_probability": 0.24,
+          "wind_level": 3
+        },
+        {
+          "time": "evening",
+          "condition": "多云",
+          "temperature_c": 29,
+          "precipitation_probability": 0.28,
+          "wind_level": 3
+        }
+      ],
+      "planning_advice": [
+        "午后体感偏热，建议安排室内停靠点。",
+        "夜间跨商圈建议减少露天步行。"
+      ],
+      "alerts": []
+    },
+    {
+      "region": "guangzhou",
+      "district": "yuexiu",
+      "district_name": "越秀区",
+      "hourly": [
+        {
+          "time": "morning",
+          "condition": "晴",
+          "temperature_c": 26,
+          "precipitation_probability": 0.12,
+          "wind_level": 2
+        },
+        {
+          "time": "afternoon",
+          "condition": "晴",
+          "temperature_c": 30,
+          "precipitation_probability": 0.18,
+          "wind_level": 2
+        },
+        {
+          "time": "evening",
+          "condition": "多云",
+          "temperature_c": 28,
+          "precipitation_probability": 0.22,
+          "wind_level": 3
+        }
+      ],
+      "planning_advice": [
+        "老城步行段较密，晴热天气需预留补水休息。",
+        "历史街区适合室内外穿插。"
+      ],
+      "alerts": []
+    },
+    {
+      "region": "guangzhou",
+      "district": "panyu",
+      "district_name": "番禺区",
+      "hourly": [
+        {
+          "time": "morning",
+          "condition": "阴",
+          "temperature_c": 27,
+          "precipitation_probability": 0.26,
+          "wind_level": 2
+        },
+        {
+          "time": "afternoon",
+          "condition": "阴",
+          "temperature_c": 29,
+          "precipitation_probability": 0.34,
+          "wind_level": 3
+        },
+        {
+          "time": "evening",
+          "condition": "阵雨转多云",
+          "temperature_c": 27,
+          "precipitation_probability": 0.38,
+          "wind_level": 3
+        }
+      ],
+      "planning_advice": [
+        "阴天适合长停留活动，但跨点移动要保留车程缓冲。",
+        "亲子活动宜搭配一处稳定室内节点。"
+      ],
+      "alerts": []
+    },
+    {
+      "region": "guangzhou",
+      "district": "haizhu",
+      "district_name": "海珠区",
+      "hourly": [
+        {
+          "time": "morning",
+          "condition": "多云",
+          "temperature_c": 27,
+          "precipitation_probability": 0.2,
+          "wind_level": 2
+        },
+        {
+          "time": "afternoon",
+          "condition": "多云",
+          "temperature_c": 30,
+          "precipitation_probability": 0.27,
+          "wind_level": 3
+        },
+        {
+          "time": "evening",
+          "condition": "江风多云",
+          "temperature_c": 28,
+          "precipitation_probability": 0.3,
+          "wind_level": 4
+        }
+      ],
+      "planning_advice": [
+        "滨江和湿地区域适合傍晚安排，但需关注风力与降雨。",
+        "会展日琶洲周边队列波动大。"
+      ],
+      "alerts": []
+    },
+    {
+      "region": "guangzhou",
+      "district": "baiyun",
+      "district_name": "白云区",
+      "hourly": [
+        {
+          "time": "morning",
+          "condition": "小雨",
+          "temperature_c": 24,
+          "precipitation_probability": 0.58,
+          "wind_level": 2
+        },
+        {
+          "time": "afternoon",
+          "condition": "小雨",
+          "temperature_c": 26,
+          "precipitation_probability": 0.7,
+          "wind_level": 3
+        },
+        {
+          "time": "evening",
+          "condition": "小雨",
+          "temperature_c": 25,
+          "precipitation_probability": 0.74,
+          "wind_level": 3
+        }
+      ],
+      "planning_advice": [
+        "雨天优先室内商业和亲子节点。",
+        "山体步行应缩短并准备替代方案。"
+      ],
+      "alerts": [
+        "山区步道湿滑，建议减少长时间露天停留。"
+      ]
+    }
+  ],
+  "notes": "天气为演示模拟数据，用于强化时段和天气约束，不代表实时预报。"
+}

@@ -1,0 +1,6 @@
+{
+  "user_id": "u_001",
+  "plan_id": "p_demo_001",
+  "candidate_id": "c_001",
+  "confirmed_steps": ["s_101", "s_102", "s_104", "s_105"]
+}

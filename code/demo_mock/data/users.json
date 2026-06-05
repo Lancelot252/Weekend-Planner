@@ -1,0 +1,539 @@
+[
+  {
+    "user_id": "u_001",
+    "account": "family_demo",
+    "password": "family123",
+    "display_name": "周末家庭号",
+    "avatar_text": "家",
+    "account_style_label": "亲子稳妥型",
+    "region": "guangzhou",
+    "district": "tianhe",
+    "city_name": "广州",
+    "district_name": "天河区",
+    "joined_at": "2024-05-18",
+    "profile": {
+      "scene_bias": "family",
+      "cuisine": [
+        "粤菜",
+        "日料",
+        "创意菜",
+        "广府菜"
+      ],
+      "activity": [
+        "亲子",
+        "室内",
+        "博物馆",
+        "公园"
+      ],
+      "constraints": [
+        "减脂",
+        "低糖"
+      ],
+      "max_distance_km": 8,
+      "budget_level": "medium",
+      "mt_member_level": "神会员",
+      "coupon_sensitivity": "medium",
+      "recent_order_channels": [
+        "到店团购",
+        "外卖"
+      ],
+      "avg_monthly_orders": 6,
+      "home_address": "广州市天河区珠江新城",
+      "preferred_city": "广州"
+    },
+    "style": {
+      "distance": 70,
+      "surprise": 45,
+      "queue": 25,
+      "planning_style": "轻松稳妥"
+    },
+    "behavior_profile": {
+      "code": "SFNA",
+      "type_name": "稳行策划型",
+      "confidence": 74,
+      "summary": "稳行策划型（SFNA）：偏好社交亲子活动、倾向熟悉稳妥路线、近场短距离优先、低排队低摩擦",
+      "matching_hint": "优先亲子友好和室内节点；严格控制排队和距离；保持路线熟悉感",
+      "evidence": [
+        "scene_bias=family",
+        "surprise=45",
+        "queue=25",
+        "max_distance_km=8",
+        "distance_sensitivity=70"
+      ],
+      "axes": [
+        {
+          "key": "social_energy",
+          "label": "社交能量",
+          "low_label": "安静独处",
+          "high_label": "社交同行",
+          "value": 65
+        },
+        {
+          "key": "novelty_seeking",
+          "label": "探索偏好",
+          "low_label": "熟悉稳妥",
+          "high_label": "探索新鲜",
+          "value": 30
+        },
+        {
+          "key": "mobility_flex",
+          "label": "移动弹性",
+          "low_label": "近场省力",
+          "high_label": "跨区移动",
+          "value": 25
+        },
+        {
+          "key": "friction_tolerance",
+          "label": "摩擦容忍",
+          "low_label": "低等待低复杂",
+          "high_label": "可排队可折腾",
+          "value": 20
+        }
+      ]
+    },
+    "privacy": {
+      "memory_paused": false,
+      "local_only": true
+    },
+    "history": [
+      {
+        "id": "family-queue",
+        "text": "上次反馈：孩子不喜欢等待太久，优先短排队和可预约。",
+        "created_at": "2026-04-20T14:00:00+08:00"
+      },
+      {
+        "id": "family-food",
+        "text": "偏好记录：晚餐更喜欢清淡、低糖、有儿童座椅的餐厅。",
+        "created_at": "2026-04-27T18:30:00+08:00"
+      }
+    ]
+  },
+  {
+    "user_id": "u_friends",
+    "account": "friends_demo",
+    "password": "friends123",
+    "display_name": "朋友聚会号",
+    "avatar_text": "友",
+    "account_style_label": "朋友社交型",
+    "region": "guangzhou",
+    "district": "yuexiu",
+    "city_name": "广州",
+    "district_name": "越秀区",
+    "joined_at": "2024-08-02",
+    "profile": {
+      "scene_bias": "friends",
+      "cuisine": [
+        "西餐",
+        "韩餐",
+        "泰餐",
+        "烧烤"
+      ],
+      "activity": [
+        "citywalk",
+        "拍照",
+        "酒吧",
+        "艺术"
+      ],
+      "constraints": [],
+      "max_distance_km": 10,
+      "budget_level": "high",
+      "mt_member_level": "黑珍珠偏好",
+      "coupon_sensitivity": "high",
+      "recent_order_channels": [
+        "到店团购",
+        "外卖",
+        "景点门票"
+      ],
+      "avg_monthly_orders": 8,
+      "home_address": "广州市越秀区北京路",
+      "preferred_city": "广州"
+    },
+    "style": {
+      "distance": 55,
+      "surprise": 78,
+      "queue": 42,
+      "planning_style": "热闹有记忆点"
+    },
+    "behavior_profile": {
+      "code": "SENA",
+      "type_name": "社交打卡型",
+      "confidence": 78,
+      "summary": "社交打卡型（SENA）：偏好热闹社交氛围、追求新鲜打卡体验、中等移动弹性、对排队有一定容忍",
+      "matching_hint": "优先拍照打卡节点和社交氛围强的场所；适度放宽距离和排队约束",
+      "evidence": [
+        "scene_bias=friends",
+        "surprise=78",
+        "queue=42",
+        "max_distance_km=10",
+        "distance_sensitivity=55"
+      ],
+      "axes": [
+        {
+          "key": "social_energy",
+          "label": "社交能量",
+          "low_label": "安静独处",
+          "high_label": "社交同行",
+          "value": 85
+        },
+        {
+          "key": "novelty_seeking",
+          "label": "探索偏好",
+          "low_label": "熟悉稳妥",
+          "high_label": "探索新鲜",
+          "value": 75
+        },
+        {
+          "key": "mobility_flex",
+          "label": "移动弹性",
+          "low_label": "近场省力",
+          "high_label": "跨区移动",
+          "value": 40
+        },
+        {
+          "key": "friction_tolerance",
+          "label": "摩擦容忍",
+          "low_label": "低等待低复杂",
+          "high_label": "可排队可折腾",
+          "value": 45
+        }
+      ]
+    },
+    "privacy": {
+      "memory_paused": false,
+      "local_only": true
+    },
+    "history": [
+      {
+        "id": "friends-photo",
+        "text": "上次反馈：更喜欢适合拍照、氛围强的店和街区。",
+        "created_at": "2026-04-21T20:20:00+08:00"
+      },
+      {
+        "id": "friends-late",
+        "text": "偏好记录：可以接受稍晚结束，但不喜欢换乘太多。",
+        "created_at": "2026-04-28T22:00:00+08:00"
+      }
+    ]
+  },
+  {
+    "user_id": "u_solo",
+    "account": "solo_demo",
+    "password": "solo123",
+    "display_name": "独处放松号",
+    "avatar_text": "静",
+    "account_style_label": "独处安静型",
+    "region": "guangzhou",
+    "district": "haizhu",
+    "city_name": "广州",
+    "district_name": "海珠区",
+    "joined_at": "2024-10-11",
+    "profile": {
+      "scene_bias": "solo",
+      "cuisine": [
+        "日料",
+        "咖啡",
+        "素食"
+      ],
+      "activity": [
+        "阅读",
+        "安静室内",
+        "艺术",
+        "书店"
+      ],
+      "constraints": [
+        "低脂"
+      ],
+      "max_distance_km": 6,
+      "budget_level": "medium",
+      "mt_member_level": "普通会员",
+      "coupon_sensitivity": "low",
+      "recent_order_channels": [
+        "到店团购"
+      ],
+      "avg_monthly_orders": 10,
+      "home_address": "广州市海珠区广州塔",
+      "preferred_city": "广州"
+    },
+    "style": {
+      "distance": 82,
+      "surprise": 35,
+      "queue": 18,
+      "planning_style": "安静低打扰"
+    },
+    "behavior_profile": {
+      "code": "QFNA",
+      "type_name": "安静低扰型",
+      "confidence": 80,
+      "summary": "安静低扰型（QFNA）：偏好安静独处空间、倾向熟悉稳定场所、近场短距离、低等待零压力",
+      "matching_hint": "优先安静座位宽松的节点；严格控制距离和排队；保持低社交压力",
+      "evidence": [
+        "scene_bias=solo",
+        "surprise=35",
+        "queue=18",
+        "max_distance_km=6",
+        "distance_sensitivity=82"
+      ],
+      "axes": [
+        {
+          "key": "social_energy",
+          "label": "社交能量",
+          "low_label": "安静独处",
+          "high_label": "社交同行",
+          "value": 15
+        },
+        {
+          "key": "novelty_seeking",
+          "label": "探索偏好",
+          "low_label": "熟悉稳妥",
+          "high_label": "探索新鲜",
+          "value": 25
+        },
+        {
+          "key": "mobility_flex",
+          "label": "移动弹性",
+          "low_label": "近场省力",
+          "high_label": "跨区移动",
+          "value": 15
+        },
+        {
+          "key": "friction_tolerance",
+          "label": "摩擦容忍",
+          "low_label": "低等待低复杂",
+          "high_label": "可排队可折腾",
+          "value": 12
+        }
+      ]
+    },
+    "privacy": {
+      "memory_paused": false,
+      "local_only": true
+    },
+    "history": [
+      {
+        "id": "solo-quiet",
+        "text": "上次反馈：喜欢安静、座位宽松、可以独处一小时以上。",
+        "created_at": "2026-04-22T15:40:00+08:00"
+      },
+      {
+        "id": "solo-distance",
+        "text": "偏好记录：不想跨区太远，步行或短地铁优先。",
+        "created_at": "2026-04-29T16:10:00+08:00"
+      }
+    ]
+  },
+  {
+    "user_id": "u_explorer",
+    "account": "explorer_demo",
+    "password": "explore123",
+    "display_name": "城市探索号",
+    "avatar_text": "探",
+    "account_style_label": "高探索长距离型",
+    "region": "guangzhou",
+    "district": "panyu",
+    "city_name": "广州",
+    "district_name": "番禺区",
+    "joined_at": "2024-06-09",
+    "profile": {
+      "scene_bias": "solo",
+      "cuisine": [
+        "川菜",
+        "湘菜",
+        "火锅",
+        "小吃"
+      ],
+      "activity": [
+        "历史",
+        "博物馆",
+        "胡同",
+        "登山"
+      ],
+      "constraints": [],
+      "max_distance_km": 30,
+      "budget_level": "medium",
+      "mt_member_level": "神会员",
+      "coupon_sensitivity": "medium",
+      "recent_order_channels": [
+        "到店团购",
+        "外卖"
+      ],
+      "avg_monthly_orders": 12,
+      "home_address": "广州市番禺区万博",
+      "preferred_city": "广州"
+    },
+    "style": {
+      "distance": 28,
+      "surprise": 90,
+      "queue": 58,
+      "planning_style": "探索优先"
+    },
+    "behavior_profile": {
+      "code": "QEMT",
+      "type_name": "城市探索型",
+      "confidence": 82,
+      "summary": "城市探索型（QEMT）：偏安静、爱探索、可跨区长距离移动、能接受排队等待",
+      "matching_hint": "保留新鲜体验和差异化节点；提高跨区探索容忍度；放宽排队约束",
+      "evidence": [
+        "scene_bias=solo",
+        "surprise=90",
+        "max_distance_km=30",
+        "queue=58",
+        "distance_sensitivity=28"
+      ],
+      "axes": [
+        {
+          "key": "social_energy",
+          "label": "社交能量",
+          "low_label": "安静独处",
+          "high_label": "社交同行",
+          "value": 25
+        },
+        {
+          "key": "novelty_seeking",
+          "label": "探索偏好",
+          "low_label": "熟悉稳妥",
+          "high_label": "探索新鲜",
+          "value": 90
+        },
+        {
+          "key": "mobility_flex",
+          "label": "移动弹性",
+          "low_label": "近场省力",
+          "high_label": "跨区移动",
+          "value": 88
+        },
+        {
+          "key": "friction_tolerance",
+          "label": "摩擦容忍",
+          "low_label": "低等待低复杂",
+          "high_label": "可排队可折腾",
+          "value": 58
+        }
+      ]
+    },
+    "privacy": {
+      "memory_paused": false,
+      "local_only": true
+    },
+    "history": [
+      {
+        "id": "explorer-novelty",
+        "text": "上次反馈：愿意多走路换取更有城市感和历史感的体验。",
+        "created_at": "2026-04-23T17:30:00+08:00"
+      },
+      {
+        "id": "explorer-spicy",
+        "text": "偏好记录：接受重口味和排队，但希望路线有明显差异。",
+        "created_at": "2026-04-30T19:00:00+08:00"
+      }
+    ]
+  },
+  {
+    "user_id": "u_couple",
+    "account": "couple_demo",
+    "password": "couple123",
+    "display_name": "约会纪念号",
+    "avatar_text": "约",
+    "account_style_label": "约会氛围型",
+    "region": "guangzhou",
+    "district": "baiyun",
+    "city_name": "广州",
+    "district_name": "白云区",
+    "joined_at": "2024-09-24",
+    "profile": {
+      "scene_bias": "couple",
+      "cuisine": [
+        "法餐",
+        "意大利菜",
+        "日料",
+        "创意菜"
+      ],
+      "activity": [
+        "艺术",
+        "拍照",
+        "花园",
+        "夜景"
+      ],
+      "constraints": [
+        "低脂"
+      ],
+      "max_distance_km": 15,
+      "budget_level": "high",
+      "mt_member_level": "黑珍珠偏好",
+      "coupon_sensitivity": "high",
+      "recent_order_channels": [
+        "到店团购",
+        "外卖",
+        "景点门票"
+      ],
+      "avg_monthly_orders": 14,
+      "home_address": "广州市白云区白云新城",
+      "preferred_city": "广州"
+    },
+    "style": {
+      "distance": 48,
+      "surprise": 72,
+      "queue": 34,
+      "planning_style": "氛围和仪式感优先"
+    },
+    "behavior_profile": {
+      "code": "SENA",
+      "type_name": "氛围仪式型",
+      "confidence": 78,
+      "summary": "氛围仪式型（SENA）：偏好双人社交氛围、追求新鲜仪式感节点、中等移动弹性、对摩擦有一定容忍",
+      "matching_hint": "优先氛围感强和适合约会的节点；可适度放宽距离和预算；控制噪音和拥挤",
+      "evidence": [
+        "scene_bias=couple",
+        "surprise=72",
+        "queue=34",
+        "max_distance_km=15",
+        "distance_sensitivity=48"
+      ],
+      "axes": [
+        {
+          "key": "social_energy",
+          "label": "社交能量",
+          "low_label": "安静独处",
+          "high_label": "社交同行",
+          "value": 70
+        },
+        {
+          "key": "novelty_seeking",
+          "label": "探索偏好",
+          "low_label": "熟悉稳妥",
+          "high_label": "探索新鲜",
+          "value": 70
+        },
+        {
+          "key": "mobility_flex",
+          "label": "移动弹性",
+          "low_label": "近场省力",
+          "high_label": "跨区移动",
+          "value": 50
+        },
+        {
+          "key": "friction_tolerance",
+          "label": "摩擦容忍",
+          "low_label": "低等待低复杂",
+          "high_label": "可排队可折腾",
+          "value": 35
+        }
+      ]
+    },
+    "privacy": {
+      "memory_paused": false,
+      "local_only": true
+    },
+    "history": [
+      {
+        "id": "couple-view",
+        "text": "上次反馈：更喜欢夜景、安静座位和适合聊天的餐厅。",
+        "created_at": "2026-04-24T21:00:00+08:00"
+      },
+      {
+        "id": "couple-surprise",
+        "text": "偏好记录：可以接受一点惊喜，但不要太吵或太赶。",
+        "created_at": "2026-05-01T20:00:00+08:00"
+      }
+    ]
+  }
+]

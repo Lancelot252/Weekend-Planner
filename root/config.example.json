@@ -1,0 +1,71 @@
+{
+  "llm": {
+    "provider": "openai_compatible",
+    "api_key": "YOUR_API_KEY_HERE",
+    "base_url": "https://api.openai.com/v1",
+    "model": "qwen3.5-plus",
+    "fast_model": "qwen3.5-plus",
+    "pro_model": "qwen3.5-plus",
+    "fallback_model": null,
+    "task_models": {
+      "intent_parse": "fast",
+      "plan_node": "fast",
+      "reevaluate": "pro",
+      "operation": "pro"
+    },
+    "task_max_tokens": {
+      "intent_parse": 1000,
+      "plan_node": 4096,
+      "reevaluate": 1600,
+      "operation": 1600
+    },
+    "task_response_format": {
+      "intent_parse": true,
+      "plan_node": false,
+      "reevaluate": true,
+      "operation": true
+    },
+    "task_timeout_seconds": {
+      "plan_node": 120
+    },
+    "task_max_retries": {
+      "plan_node": 1
+    },
+    "temperature": 0.2,
+    "timeout_seconds": 180,
+    "max_retries": 2
+  },
+  "agent": {
+    "default_user_id": "u_001",
+    "default_region": "guangzhou",
+    "default_district": "tianhe",
+    "default_start_time": "14:00",
+    "default_duration_hours": 5,
+    "default_max_distance_km": 8,
+    "candidate_count": 3,
+    "use_langgraph": true,
+    "enable_legacy_fallback": true,
+    "require_execution_confirmation": true
+  },
+  "memory": {
+    "base_dir": "memory",
+    "rl_policy_path": "memory/global/rl_policy.json",
+    "plan_cache_path": "memory/cache/plan_memory.sqlite",
+    "graph_checkpoint_path": "memory/cache/agent_graph.sqlite",
+    "plan_cache_enabled": true
+  },
+  "mock": {
+    "enabled": true,
+    "seed": 42,
+    "use_amap_routes": true
+  },
+  "amap": {
+    "api_key": "YOUR_AMAP_KEY_HERE",
+    "base_url": "https://restapi.amap.com",
+    "timeout_seconds": 10
+  },
+  "runtime": {
+    "log_level": "info",
+    "json_stdout": true
+  }
+}

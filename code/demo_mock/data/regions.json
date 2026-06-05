@@ -1,0 +1,156 @@
+[
+  {
+    "region": "guangzhou",
+    "district": "tianhe",
+    "display_name": "广州天河",
+    "weather": "多云",
+    "temperature_c": 30,
+    "traffic": "珠江新城与体育西晚高峰换点成本高，适合压缩跨商圈移动次数。",
+    "traits": [
+      "珠江新城",
+      "博物馆与剧院集中",
+      "商场密集",
+      "商务餐饮丰富"
+    ],
+    "city_code": "440100",
+    "adcode": "440106",
+    "city_name": "广州",
+    "district_name": "天河区",
+    "mt_region_key": "guangzhou:tianhe",
+    "business_areas": [
+      "珠江新城",
+      "体育西",
+      "天河城",
+      "员村"
+    ],
+    "platform_supply": {
+      "restaurant_density": "high",
+      "ticketing_density": "high",
+      "typical_peak": "周末 11:00-14:00 / 18:00-20:30"
+    }
+  },
+  {
+    "region": "guangzhou",
+    "district": "yuexiu",
+    "display_name": "广州越秀",
+    "weather": "晴",
+    "temperature_c": 29,
+    "traffic": "北京路和公园前周边步行客流高，老城路线应控制节点密度。",
+    "traits": [
+      "老城历史街区",
+      "老字号餐饮",
+      "城市公园",
+      "地铁换乘便利"
+    ],
+    "city_code": "440100",
+    "adcode": "440104",
+    "city_name": "广州",
+    "district_name": "越秀区",
+    "mt_region_key": "guangzhou:yuexiu",
+    "business_areas": [
+      "北京路",
+      "小北",
+      "淘金",
+      "公园前"
+    ],
+    "platform_supply": {
+      "restaurant_density": "high",
+      "ticketing_density": "high",
+      "typical_peak": "周末 11:00-14:00 / 18:00-20:30"
+    }
+  },
+  {
+    "region": "guangzhou",
+    "district": "panyu",
+    "display_name": "广州番禺",
+    "weather": "阴",
+    "temperature_c": 28,
+    "traffic": "万博、长隆、市桥之间跨度较大，主链不宜高频跨区跳转。",
+    "traits": [
+      "亲子乐园",
+      "岭南园林",
+      "大型商圈",
+      "跨区路程较长"
+    ],
+    "city_code": "440100",
+    "adcode": "440113",
+    "city_name": "广州",
+    "district_name": "番禺区",
+    "mt_region_key": "guangzhou:panyu",
+    "business_areas": [
+      "万博",
+      "长隆",
+      "市桥",
+      "沙湾"
+    ],
+    "platform_supply": {
+      "restaurant_density": "medium",
+      "ticketing_density": "high",
+      "typical_peak": "周末 11:00-14:00 / 18:00-20:30"
+    }
+  },
+  {
+    "region": "guangzhou",
+    "district": "haizhu",
+    "display_name": "广州海珠",
+    "weather": "多云",
+    "temperature_c": 29,
+    "traffic": "广州塔、琶洲、江南西会展或周末夜间波动明显，需要给拥堵留余量。",
+    "traits": [
+      "广州塔",
+      "滨江夜景",
+      "会展商圈",
+      "湿地公园"
+    ],
+    "city_code": "440100",
+    "adcode": "440105",
+    "city_name": "广州",
+    "district_name": "海珠区",
+    "mt_region_key": "guangzhou:haizhu",
+    "business_areas": [
+      "广州塔-赤岗",
+      "江南西-昌岗",
+      "琶洲",
+      "海珠湿地",
+      "中大-瑞康路",
+      "太古仓-工业大道",
+      "新滘/南洲",
+      "滨江路"
+    ],
+    "platform_supply": {
+      "restaurant_density": "high",
+      "ticketing_density": "medium",
+      "typical_peak": "周末 11:00-14:00 / 18:00-20:30"
+    }
+  },
+  {
+    "region": "guangzhou",
+    "district": "baiyun",
+    "display_name": "广州白云",
+    "weather": "小雨",
+    "temperature_c": 26,
+    "traffic": "白云山、白云新城和嘉禾望岗跨度大，雨天需减少露天换乘。",
+    "traits": [
+      "白云山",
+      "白云新城",
+      "机场接驳",
+      "自然景观"
+    ],
+    "city_code": "440100",
+    "adcode": "440111",
+    "city_name": "广州",
+    "district_name": "白云区",
+    "mt_region_key": "guangzhou:baiyun",
+    "business_areas": [
+      "白云山",
+      "白云新城",
+      "嘉禾望岗",
+      "机场路"
+    ],
+    "platform_supply": {
+      "restaurant_density": "medium",
+      "ticketing_density": "medium",
+      "typical_peak": "周末 11:00-14:00 / 18:00-20:30"
+    }
+  }
+]

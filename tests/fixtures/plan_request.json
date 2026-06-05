@@ -1,0 +1,12 @@
+{
+  "user_id": "u_001",
+  "raw_text": "今天下午和老婆孩子出去玩，孩子5岁，老婆在减脂，别太远",
+  "form_data": {
+    "location": "珠江新城",
+    "party_size": 3,
+    "start_time": "14:00",
+    "duration_hours": 5,
+    "max_distance_km": 8,
+    "budget_level": "medium"
+  }
+}
